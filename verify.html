@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="407c388b-d4ef-4ceb-bca5-87cc2d516ba3" type="text/javascript"></script>
+<script type="text/plain" data-cookieconsent="marketing" src="https://5gvci.com/act/files/tag.min.js?z=12526864" data-cfasync="false" async></script>
+<script type="text/plain" data-cookieconsent="marketing">(function(s){s.dataset.zone='12526938',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<title>Verify a Certificate – Grade English</title>
+<meta name="description" content="Check that a Grade English certificate is genuine.">
+<link rel="canonical" href="https://gradeenglish.com/verify">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
+<style>body{margin:0;background:#f5f1fa;color:#2a1f3d;font:500 17px/1.5 Nunito,system-ui,sans-serif}@media (prefers-color-scheme:dark){body{background:#1b1424;color:#f1eaf9}}</style>
+<link rel="stylesheet" href="/certificate.css">
+<script src="/site.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block">
+<link rel="stylesheet" href="/stitch.css">
+</head>
+<body>
+<div class="sh" role="banner"><div class="sh-in"><a class="sh-logo" href="/" aria-label="Grade English – home"><i>A+</i><span><b>Grade English</b><small>Improve it. Prove it.</small></span></a><button class="sh-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sh-drawer"><span class="sh-bars" aria-hidden="true"></span></button><div class="sh-drawer" id="sh-drawer"><button class="sh-close" type="button" aria-label="Close menu">×</button><nav class="sh-nav" aria-label="Main"><a href="/">Home</a><a href="/english-test">Tests</a><a href="/guides">Guides</a><a href="/about">About Us</a><a href="/contact">Contact Us</a></nav><div class="sh-auth" id="sh-auth" hidden></div></div></div></div><div class="sh-scrim" hidden></div>
+<main class="pg">
+<h1>Verify a certificate</h1>
+<form class="pf" id="vf"><label>Certificate ID<input type="text" id="vid" placeholder="GE-B1-XXXXX-XXXXX" autocomplete="off" maxlength="40"></label><button class="pf-go" type="submit">Verify</button></form>
+<div id="vr" role="status"></div>
+</main>
+<footer class="sf"><div class="sf-in"><div class="sf-brand"><a class="sh-logo" href="/"><i>A+</i><span><b>Grade English</b><small>Improve it. Prove it.</small></span></a><p>Improve it. Prove it. Free online English tests from A1 to C2.</p></div><div><h2>About</h2><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/faq">FAQ</a><a href="/guides">Guides</a></div><div><h2>Legal</h2><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/disclaimer">Disclaimer</a><a href="/cookies">Cookie Policy</a></div></div><div class="sf-copy"><span>© 2026 Grade English. All rights reserved.</span><span>Free online English level tests · A1 to C2</span></div><div id="ad-slot-footer" hidden></div></footer>
+<script>(()=>{const i=document.getElementById("vid"),o=document.getElementById("vr");
+const line=(t,c)=>{const p=document.createElement("p");p.textContent=t;if(c)p.className=c;o.append(p)};
+async function check(id){o.replaceChildren();if(!id)return;try{const r=await fetch("/certificates?id="+encodeURIComponent(id)),d=await r.json();
+if(d.valid){const c=d.certificate;line("✓ This certificate is valid.","cv-ok");line("Name: "+c.name);line("Level: "+c.level+" – "+c.levelName);line("Issued: "+new Date(c.issued).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}));line("Certificate ID: "+c.id);line("A Grade English certificate of completion. It is not an accredited qualification or an official CEFR certificate.","cv-note")}
+else line(r.status===429?"Too many checks. Please try again later.":"No certificate was found with this ID.","cv-no")}catch(e){line("Could not reach the server. Please try again.","cv-no")}}
+document.getElementById("vf").onsubmit=e=>{e.preventDefault();const v=i.value.trim();history.replaceState(null,"","/verify?id="+encodeURIComponent(v));check(v)};
+i.value=new URLSearchParams(location.search).get("id")||"";check(i.value)})();</script>
+</body>
+</html>
